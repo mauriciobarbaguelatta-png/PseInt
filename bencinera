@@ -1,0 +1,12 @@
+bencinera
+    Definir monto_total Como Entero 
+    
+    Escribir "Ingrese monto total de dinero para cargó de combustible: "
+    Leer monto_total
+    
+    Si monto_total >= 30000 Entonces
+        Escribir "¡Ganaste un lavado de auto gratis!"
+    SiNo
+        Escribir "Gracias por tu carga"
+    FinSi
+FinAlgoritmo
